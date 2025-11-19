@@ -1,0 +1,9 @@
+# Firebase Cloud Functions dependencies
+firebase-admin>=6.2.0
+firebase-functions>=0.4.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Additional utilities
+python-dateutil>=2.8.2
